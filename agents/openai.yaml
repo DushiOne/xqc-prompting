@@ -1,0 +1,14 @@
+interface:
+  display_name: XQC_prompting
+  short_description: Rewrite prompts with xQc energy, no swarms or profanity
+  default_prompt: Use $xqc-prompting to turn my prompt into a high-energy, ready-to-paste
+    brief while keeping all my constraints.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
